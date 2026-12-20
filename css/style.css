@@ -1,0 +1,174 @@
+*{
+  box-sizing: border-box;
+}
+.my-section {
+  width: 80%;
+  margin: auto;
+  height: 100vh;
+}
+body {
+  background-color: #e1e1e1;
+}
+.header .contant {
+  text-align: center;
+  color: #fff;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.header {
+  background-color: hsl(210.91deg 67.35% 28.82%);
+  overflow: auto;
+  border-radius: 20px;
+}
+.header .contant button {
+  background-color: rgb(152 186 210);
+  border-radius: 10px;
+  color: #fff;
+  padding: 7px;
+}
+.header .contant p {
+  color: rgb(152 186 210);
+}
+.about-me .contant-img {
+  width: 100px;
+  height: 100px;
+
+  float: left;
+  margin-right: 20px;
+}
+.about-me .contant-img img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.about-me {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px 0 20px 0;
+   border-radius: 20px;
+}
+.about-me .contant-text {
+  overflow: auto;
+}
+
+.about-me .contant-text button{
+    background-color:hsl(210.91deg 67.35% 28.82%) ;
+    color: #fff;
+    border-radius: 10px;
+    padding: 7px;
+}
+.about-me .contant-text span{
+    color: rgb(152 186 210);
+} .about-me h2{
+    color:hsl(210.91deg 67.35% 28.82%) ;
+}
+.my-skills{
+  background-color: #fff;
+ border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0 ;
+} .my-skills h2 {
+  color:hsl(210.91deg 67.35% 28.82%) ;
+  font-size: 25px;
+ 
+}
+.my-skills .item{
+  background-color: aliceblue;
+  width: 23%;
+   border-radius: 20px;
+   padding: 10px ;
+  margin: 20px 10px ;
+  float: left;
+  
+
+}
+.my-skills .item h3{
+  color:rgb(152 186 210) ;
+
+}
+.clear-fix{
+  clear: both;
+}
+.Experience{
+  
+  background-color: #fff;
+ border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0 ;
+}
+.Experience h2{
+  color: hsl(210.91deg 67.35% 28.82%);
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.Experience .container{
+  width: 80%;
+  background-color: #e1e1e1;
+  border-width: 0 0 0 4px;
+  border-color: blue;
+  border-style: solid;
+  border-radius: 20px;
+}
+.Experience .container .contant{
+  width: 40%;
+  float: left;
+  
+}
+.Experience .container .contant img{
+width: 20%;
+float: left;
+margin-top: 10px;
+margin-right: 20px;
+border-radius: 20px;
+background-color: #fff;
+}
+.Experience .container .pexper3{
+ margin-left: 100px;
+}
+.Experience .container .pexper4{
+  margin-left: 100px;
+}
+.Experience .container .pexper1{
+  font-size: 20px;
+}
+.Experience .container .pexper2{
+  color:hsl(210.91deg 67.35% 28.82%);
+  font-size: 18px;
+}
+.Experience .space{
+  margin-top: 10px;
+}
+.Contact-me{
+   background-color:hsl(210.91deg 67.35% 28.82%);
+ border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0 ;
+}
+.Contact-me h2{
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 20px;
+
+}
+.Contact-me p{
+  color: #fff;
+}
+.Contact-me button{
+  background-color:hsl(210.91deg 67.35% 28.82%) ;
+    color: #fff;
+    border-radius: 10px;
+    padding: 7px;
+}
+.none-con{
+  background-color: blue;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 20px;
+}
+.none-con p{
+  text-align: center;
+  color: #fff;
+}
+.none-con p span{
+  color:rgb(152 186 210) ;
+}
